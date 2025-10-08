@@ -21,13 +21,11 @@ body {
     min-height: 100dvh;
 }
 
-/* Advanced Global Animations */
 @keyframes fadeInBody {
     from { opacity: 0; }
     to { opacity: 1; }
 }
 
-/* Smooth entrance animation for all sections */
 .animate-on-scroll {
     opacity: 0;
     transform: translateY(50px);
@@ -39,7 +37,6 @@ body {
     transform: translateY(0);
 }
 
-/* Magnetic hover effect */
 .magnetic {
     transition: transform 0.3s ease;
 }
@@ -48,7 +45,6 @@ body {
     transform: scale(1.05);
 }
 
-/* Floating animation */
 .float {
     animation: floatGeneral 6s ease-in-out infinite;
 }
@@ -58,7 +54,6 @@ body {
     50% { transform: translateY(-20px); }
 }
 
-/* Text reveal animation */
 .text-reveal {
     overflow: hidden;
     position: relative;
@@ -80,7 +75,6 @@ body {
     100% { transform: translateX(100%); }
 }
 
-/* Glitch effect for special elements */
 .glitch {
     position: relative;
     animation: glitch-animation 2s infinite;
@@ -99,7 +93,6 @@ body {
     90% { transform: translate(1px, 2px); }
 }
 
-/* Neon glow effect */
 .neon-glow {
     animation: neonGlow 2s ease-in-out infinite alternate;
 }
@@ -113,7 +106,6 @@ body {
     }
 }
 
-/* Particle effect background */
 .particles {
     position: absolute;
     width: 100%;
@@ -148,7 +140,6 @@ body {
     }
 }
 
-/* Morphing shapes */
 .morph {
     animation: morphShape 4s ease-in-out infinite;
 }
@@ -160,7 +151,6 @@ body {
     75% { border-radius: 30% 80% 20% 50%; }
 }
 
-/* Advanced button ripple effect */
 .ripple {
     position: relative;
     overflow: hidden;
@@ -191,7 +181,6 @@ body {
     width: 100%;
 }
 
-/* Navigation */
 .navbar {
     position: fixed;
     top: 0;
@@ -276,7 +265,6 @@ body {
     transition: 0.3s;
 }
 
-/* Button Styles */
 .btn {
     display: inline-block;
     padding: 0.75rem 1.5rem;
@@ -353,7 +341,6 @@ body {
     width: 100%;
 }
 
-/* Hero Section */
 .hero {
     min-height: 100vh;
     display: flex;
@@ -494,7 +481,6 @@ body {
     }
 }
 
-/* Code Window */
 .code-window {
     background: #1e1e1e;
     border-radius: 12px;
@@ -577,7 +563,6 @@ body {
     }
 }
 
-/* Sections */
 .section-header {
     text-align: center;
     margin-bottom: 4rem;
@@ -601,7 +586,6 @@ body {
     line-height: 1.6;
 }
 
-/* Features Section */
 .features {
     padding: 6rem 0;
     background: #f8fafc;
@@ -700,7 +684,6 @@ body {
     padding: clamp(1rem, 2vw, 2rem);
 }
 
-/* Premium Course Cards */
 .course-card {
     background: white;
     border-radius: 20px;
@@ -745,7 +728,6 @@ body {
     box-shadow: 0 25px 60px rgba(102, 126, 234, 0.15);
 }
 
-/* Enhanced Course Image Backgrounds */
 .course-image {
     height: 250px;
     display: flex;
@@ -772,7 +754,6 @@ body {
     background: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #334155 100%);
 }
 
-/* Enhanced Course Badges */
 .course-badge {
     position: absolute;
     top: 1rem;
@@ -816,7 +797,6 @@ body {
     50% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
 }
 
-/* Course Instructors */
 .course-instructor {
     position: absolute;
     top: 1rem;
@@ -856,7 +836,7 @@ body {
     50% { transform: translateY(-5px); }
 }
 
-/* Technology Icons and Elements */
+
 .course-logos {
     display: flex;
     gap: 1rem;
@@ -957,7 +937,7 @@ body {
 .tech-badge.react { background: #58cced; color: #000; }
 .tech-badge.nodejs { background: #339933; } 
 
-/* Enhanced Course Content */
+
 .course-content {
     padding: 2.5rem;
     position: relative;
@@ -1041,7 +1021,6 @@ body {
 }
 
 
-/* About Section */
 .about {
     padding: 6rem 0;
     background: #f8fafc;
@@ -1209,7 +1188,6 @@ body {
     }
 }
 
-/* Contact Section */
 .contact {
     padding: 6rem 0;
 }
@@ -1313,7 +1291,6 @@ body {
     }
 }
 
-/* Footer */
 .footer {
     background: #1a1a1a;
     color: white;
@@ -1410,7 +1387,6 @@ body {
     color: #ccc;
 }
 
-/* Responsive Design */
 @media (max-width: 1024px) {
     .hero-content {
         grid-template-columns: 1fr;
@@ -1498,8 +1474,6 @@ body {
         display: none;
     }
 }
-
-/* Advanced loading animations */
 .loading-dots {
     display: inline-block;
 }
@@ -1516,7 +1490,7 @@ body {
     80%, 100% { color: transparent; }
 }
 
-/* Wobble animation */
+
 .wobble {
     animation: wobble 2s ease-in-out infinite;
 }
@@ -1531,7 +1505,7 @@ body {
     100% { transform: translateX(0%); }
 }
 
-/* Tilt hover effect */
+
 .tilt {
     transform-style: preserve-3d;
     transition: transform 0.3s;
@@ -1541,7 +1515,7 @@ body {
     transform: rotateY(15deg) rotateX(10deg);
 }
 
-/* Rainbow text effect */
+
 .rainbow-text {
     background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
     background-size: 400% 400%;
@@ -1556,7 +1530,7 @@ body {
     100% { background-position: 0% 50%; }
 }
 
-/* Zoom in on scroll */
+
 .zoom-in {
     transform: scale(0.8);
     opacity: 0;
@@ -1568,7 +1542,7 @@ body {
     opacity: 1;
 }
 
-/* Slide animations */
+
 .slide-left {
     transform: translateX(-100px);
     opacity: 0;
@@ -1591,14 +1565,12 @@ body {
     opacity: 1;
 }
 
-/* Staggered animations */
 .stagger-1 { animation-delay: 0.1s; }
 .stagger-2 { animation-delay: 0.2s; }
 .stagger-3 { animation-delay: 0.3s; }
 .stagger-4 { animation-delay: 0.4s; }
 .stagger-5 { animation-delay: 0.5s; }
 
-/* Enhanced card hover effects */
 .card-3d {
     transition: transform 0.3s, box-shadow 0.3s;
 }
@@ -1608,7 +1580,6 @@ body {
     box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
 }
 
-/* Gradient border animation */
 .gradient-border {
     position: relative;
     background: white;
@@ -1632,7 +1603,6 @@ body {
     100% { filter: hue-rotate(360deg); }
 }
 
-/* Typing animation */
 .typing {
     overflow: hidden;
     border-right: 2px solid #667eea;
@@ -1651,7 +1621,6 @@ body {
     50% { border-color: #667eea; }
 }
 
-/* Enhanced navigation animations */
 .navbar {
     transition: backdrop-filter 0.3s, background-color 0.3s;
 }
@@ -1662,13 +1631,11 @@ body {
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
-/* Button press animation */
 .btn:active {
     transform: translateY(1px);
     box-shadow: 0 2px 10px rgba(102, 126, 234, 0.2);
 }
 
-/* Smooth scroll animations on scroll */
 @media (prefers-reduced-motion: no-preference) {
     .feature-card,
     .course-card,
@@ -1808,7 +1775,6 @@ body {
 }
 
 
-/* --- Responsive Adjustments --- */
 @media (max-width: 992px) {
     .instructor-card,
     .instructor-card.reverse-layout {
